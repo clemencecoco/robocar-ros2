@@ -1,0 +1,12 @@
+unified_arbiter:
+  ros__parameters:
+    rate_hz: 20.0
+    # Hold times copied from the team's per-feature arbiters
+    stop_override_sec: 3.0
+    lidar_override_sec: 0.2
+    color_override_sec: 2.0
+    # Output limits (new)
+    max_linear: 1.0        # covers green_speed = 1.0 in color_detection_final.py
+    max_angular: 2.0       # matches turn_speed_max in lidar_detection_final.py
+    max_accel: 1.0         # m/s^2, speeding up only
+    base_timeout_sec: 0.5  # constant_speed.py publishes at 20 Hz
