@@ -1,5 +1,9 @@
 # robocar-ros2
 
+```bash
+git clone --recursive https://github.com/clemencecoco/robocar-ros2.git
+```
+
 What I learned in UC San Diego ECE/MAE 148 (autonomous 1/10-scale cars, Summer
 2025), plus one extension of our team's final project: a single priority
 arbiter that lets the stop-sign, color and LiDAR behaviors run together.
@@ -10,6 +14,9 @@ arbiter that lets the stop-sign, color and LiDAR behaviors run together.
 |---|---|
 | [`docs/course-notes.md`](docs/course-notes.md) | The car, hardware e-stop, DonkeyCar behavioral cloning, PID tuning, ROS 2 with ucsd_robocar_hub2, sim-to-real lessons |
 | [`docs/final-project.md`](docs/final-project.md) | Team 4's "Autonomous Batmobile": features, demo videos, the per-feature arbiters we shipped |
+| [`docs/hub2-walkthrough.md`](docs/hub2-walkthrough.md) | The framework files our car ran on: VESC driver, LiDAR and camera launch, lane detection + PID, launch configs |
+| [`final_project_batmobile/`](final_project_batmobile) | Team 4's ROS 2 package: stop-sign, color and LiDAR detectors, constant speed, per-feature arbiters |
+| [`third_party/`](third_party) | ucsd_robocar_hub2 packages (actuator, sensor, basics, lane detection, nav, control) as pinned git submodules |
 | [`unified_arbiter/`](unified_arbiter) | ROS 2 (ament_python) package: one arbiter for all features, with tests |
 | [`scripts/scenario.py`](scripts/scenario.py) | Replays a scripted detector timeline through the arbiter and plots the output |
 
@@ -46,8 +53,8 @@ cd unified_arbiter && python3 -m pytest test
 
 ### On the car
 
-Put this package next to the team's `final_project_batmobile` in the
-ucsd_robocar workspace, rebuild, start the VESC and LiDAR nodes from
+Put `unified_arbiter` and `final_project_batmobile` in the `src/` of the
+ucsd_robocar workspace, rebuild with `build_ros2`, start the VESC and LiDAR nodes from
 ucsd_robocar_hub2, then:
 
 ```bash
@@ -69,3 +76,10 @@ Elizabeth Dam ([team repository](https://github.com/UCSD-ECEMAE-148/final-projec
 `unified_arbiter` is my extension of the team's arbiter design. The course
 framework is [ucsd_robocar_hub2](https://gitlab.com/ucsd_robocar2/ucsd_robocar_hub2)
 by Dominic Nightingale and the ECE/MAE 148 staff.
+
+## License
+
+MIT for my own code and docs (`unified_arbiter/`, `scripts/`, `docs/`).
+`final_project_batmobile/` is the team's joint work, and `third_party/` links to
+the course framework under its owners' terms; neither is covered by the MIT
+license.
