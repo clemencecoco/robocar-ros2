@@ -58,6 +58,7 @@ ucsd_robocar workspace, rebuild with `build_ros2`, start the VESC and LiDAR node
 ucsd_robocar_hub2, then:
 
 ```bash
+export ROBOFLOW_API_KEY=...   # your own key, needed for the stop-sign model
 ros2 launch unified_arbiter unified.launch.py camera_feature:=stop_sign   # or color, none
 ```
 
