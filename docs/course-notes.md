@@ -1,8 +1,7 @@
 # ECE/MAE 148 course notes
 
 My notes from UC San Diego ECE/MAE 148 (Summer 2025). Written in my own words; the course's setup guides belong to the
-instructors and are not copied here. The framework itself is
-[ucsd_robocar_hub2](https://gitlab.com/ucsd_robocar2/ucsd_robocar_hub2).
+instructors and are not copied here. The framework code is in [`ucsd_robocar_hub2/`](../ucsd_robocar_hub2).
 
 ## 1. The car
 

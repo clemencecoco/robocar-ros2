@@ -1,8 +1,6 @@
 # robocar-ros2
 
-```bash
-git clone --recursive https://github.com/clemencecoco/robocar-ros2.git
-```
+![Our car on the track](media/08_car_on_track.jpg)
 
 What I learned in UC San Diego ECE/MAE 148 (autonomous 1/10-scale cars, Summer
 2025), plus one extension of our team's final project: a single priority
@@ -16,9 +14,29 @@ arbiter that lets the stop-sign, color and LiDAR behaviors run together.
 | [`docs/final-project.md`](docs/final-project.md) | Team 4's "Autonomous Batmobile": features, demo videos, the per-feature arbiters we shipped |
 | [`docs/hub2-walkthrough.md`](docs/hub2-walkthrough.md) | The framework files our car ran on: VESC driver, LiDAR and camera launch, lane detection + PID, launch configs |
 | [`final_project_batmobile/`](final_project_batmobile) | Team 4's ROS 2 package: stop-sign, color and LiDAR detectors, constant speed, per-feature arbiters |
-| [`third_party/`](third_party) | ucsd_robocar_hub2 packages (actuator, sensor, basics, lane detection, nav, control) as pinned git submodules |
+| [`ucsd_robocar_hub2/`](ucsd_robocar_hub2) | The course's ROS 2 framework the car ran on: actuator (VESC), sensor (LiDAR, OAK-D), basics, lane detection, control, path, nav launch |
+| [`media/`](media) | Photos and video from the build |
 | [`unified_arbiter/`](unified_arbiter) | ROS 2 (ament_python) package: one arbiter for all features, with tests |
 | [`scripts/scenario.py`](scripts/scenario.py) | Replays a scripted detector timeline through the arbiter and plots the output |
+
+## Build log
+
+| | |
+|---|---|
+| ![Parts kit](media/01_parts_kit.jpg) | ![Laser cutter setup](media/02_laser_cutter_setup.jpg) |
+| The parts kit: Jetson Nano, VESC, controller, wiring | Setting up the laser cut for the top plate |
+| ![Laser cutting](media/03_laser_cutting.jpg) | ![Cut top plate](media/04_cut_top_plate.jpg) |
+| Cutting the top plate | The cut plate with mounting holes |
+| ![DonkeyCar simulator setup](media/05_donkeycar_sim_setup.jpg) | ![DonkeyCar simulator](media/06_donkeycar_sim.jpg) |
+| DonkeyCar simulator in the Ubuntu VM | Driving laps in the simulator to collect training data |
+| ![Car built](media/07_car_built.jpg) | [![First motor test](media/09_first_motor_test_poster.jpg)](media/09_first_motor_test.mp4) |
+| The assembled car on its stand | First motor test on the stand ([video](media/09_first_motor_test.mp4)) |
+
+Team demo videos: [stop sign](https://youtu.be/6DBiqFDt8yI) ·
+[color](https://youtu.be/pb56wiNUj_I) · [obstacle avoidance](https://youtu.be/g9mnh_GOr-M) ·
+[DonkeyCar autonomous laps](https://youtu.be/wXakF6iPv3Q) ·
+[DonkeyCar GPS laps](https://youtu.be/d-aGpujyBqg) ·
+[ROS 2 lane following](https://youtu.be/SRFx1kLqEJU)
 
 ## The unified arbiter
 
@@ -81,6 +99,5 @@ by Dominic Nightingale and the ECE/MAE 148 staff.
 ## License
 
 MIT for my own code and docs (`unified_arbiter/`, `scripts/`, `docs/`).
-`final_project_batmobile/` is the team's joint work, and `third_party/` links to
-the course framework under its owners' terms; neither is covered by the MIT
-license.
+`final_project_batmobile/` is the team's joint work, and `ucsd_robocar_hub2/`
+is the course staff's framework; neither is covered by the MIT license.

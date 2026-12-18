@@ -1,10 +1,7 @@
 # The ucsd_robocar_hub2 code our car ran on
 
-The course framework's packages are linked under [`third_party/`](../third_party)
-as git submodules, pinned to the commits we used. Clone with
-`git clone --recursive` (or run `git submodule update --init`) to get them.
-They are the course staff's code (no license is declared upstream), so they
-are linked here, not copied.
+The framework code is in [`ucsd_robocar_hub2/`](../ucsd_robocar_hub2) (commits listed in
+its README). File paths below are relative to that folder.
 
 ## How a command reaches the wheels
 
