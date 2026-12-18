@@ -31,10 +31,17 @@ arbiter that lets the stop-sign, color and LiDAR behaviors run together.
 | DonkeyCar simulator in the Ubuntu VM | Driving laps in the simulator to collect training data |
 | ![Car built](media/07_car_built.jpg) | [![First motor test](media/09_first_motor_test_poster.jpg)](media/09_first_motor_test.mp4) |
 | The assembled car on its stand | First motor test on the stand ([video](media/09_first_motor_test.mp4)) |
+| ![Wiring](media/10_wiring.jpg) | [![Obstacle avoidance test](media/11_obstacle_avoidance_test_poster.jpg)](media/11_obstacle_avoidance_test.mp4) |
+| Jetson Nano and wiring on the top plate | Obstacle-avoidance test on the patio ([video](media/11_obstacle_avoidance_test.mp4)) |
 
-Team demo videos: [stop sign](https://youtu.be/6DBiqFDt8yI) ·
-[color](https://youtu.be/pb56wiNUj_I) · [obstacle avoidance](https://youtu.be/g9mnh_GOr-M) ·
-[DonkeyCar autonomous laps](https://youtu.be/wXakF6iPv3Q) ·
+## Final project demos
+
+| Stop sign detector | Color detector | Obstacle avoider |
+|---|---|---|
+| [![Stop sign detector](https://img.youtube.com/vi/6DBiqFDt8yI/hqdefault.jpg)](https://youtu.be/6DBiqFDt8yI) | [![Color detector](https://img.youtube.com/vi/pb56wiNUj_I/hqdefault.jpg)](https://youtu.be/pb56wiNUj_I) | [![Obstacle avoider](https://img.youtube.com/vi/g9mnh_GOr-M/hqdefault.jpg)](https://youtu.be/g9mnh_GOr-M) |
+| Stops for 3 s at a stop sign, then continues | Green: speed up. Blue: slow down. Red: stop | Turns away from obstacles seen by the LiDAR |
+
+Earlier milestones: [DonkeyCar autonomous laps](https://youtu.be/wXakF6iPv3Q) ·
 [DonkeyCar GPS laps](https://youtu.be/d-aGpujyBqg) ·
 [ROS 2 lane following](https://youtu.be/SRFx1kLqEJU)
 
